@@ -2,417 +2,507 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#7045b8">
-
-<!-- Google Search Console Verification -->
-<meta name="google-site-verification" content="ZACGXDQtQfiuxSpuMeT-g4Tm7T6w5hpD4kVtY4EgbB4" />
-
-<!-- SEO -->
-<title>HeyU Bangladesh – Official Website</title>
-
-<meta name="description" content="HeyU Bangladesh হলো একটি বাংলা Confession ও Community Platform। মনের কথা প্রকাশ করো, নতুন মানুষের সাথে যুক্ত হও।">
-<meta name="keywords" content="HeyU Bangladesh, HeyU App, Bangla Confession, Community Chat, HeyU Official">
-<meta name="author" content="Mohammad Bulbul Ahmed">
-<meta name="robots" content="index, follow">
-
-<link rel="canonical" href="https://heyu-bangladesh.bulbulhosdan1.workers.dev/">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="HeyU Bangladesh – Official Website">
-<meta property="og:description" content="মনের কথা, নিজের মতো। Explore HeyU Bangladesh.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#28163e">
+<meta name="description" content="HeyU Bangladesh - মনের কথা, নিজের মতো। AI, Community Chat এবং Confession এক জায়গায়।">
+<meta property="og:title" content="HeyU Bangladesh">
+<meta property="og:description" content="মনের কথা, নিজের মতো। Explore HeyU.">
 <meta property="og:url" content="https://heyu-bangladesh.bulbulhosdan1.workers.dev/">
-<meta property="og:site_name" content="HeyU Bangladesh">
+<title>HeyU Bangladesh — মনের কথা, নিজের মতো</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --purple:#7045b8;
+ --deep:#28163e;
+ --pink:#e6b8ff;
+ --light:#f8f4ff;
+ --text:#30213f;
+ --muted:#81758d;
+}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-font-family:Arial,"Noto Sans Bengali",sans-serif;
-background:#faf8ff;
-color:#302442;
-line-height:1.7;
+ margin:0;
+ font-family:'Hind Siliguri',sans-serif;
+ color:var(--text);
+ background:#faf8ff;
+ overflow-x:hidden;
 }
 a{text-decoration:none;color:inherit}
-.container{width:min(1100px,92%);margin:auto}
-
+button{font-family:inherit;cursor:pointer}
+#particles{
+ position:fixed;inset:0;pointer-events:none;z-index:-1;
+ overflow:hidden;
+}
+.particle{
+ position:absolute;width:7px;height:7px;border-radius:50%;
+ background:#b78ce9;opacity:.35;
+ animation:float 12s infinite ease-in-out;
+}
+@keyframes float{
+ 0%,100%{transform:translateY(0) translateX(0)}
+ 50%{transform:translateY(-90px) translateX(35px)}
+}
 header{
-position:sticky;top:0;z-index:100;
-background:#ffffffed;
-backdrop-filter:blur(12px);
-border-bottom:1px solid #eee6fa;
+ position:sticky;top:0;z-index:20;
+ background:rgba(255,255,255,.85);
+ backdrop-filter:blur(16px);
+ border-bottom:1px solid #eee6f8;
 }
-nav{
-min-height:75px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:12px;
+.nav{
+ max-width:1100px;margin:auto;padding:12px 20px;
+ display:flex;align-items:center;justify-content:space-between;
 }
-.logo{font-size:23px;font-weight:900;color:#7045b8}
-.logo span{color:#a77bd7}
-.navlinks{display:flex;gap:20px;align-items:center;font-size:14px;font-weight:bold}
-.navlinks a:hover{color:#7045b8}
-
-.btn{
-display:inline-block;
-background:#7045b8;color:white;
-padding:12px 23px;
-border-radius:13px;
-font-weight:bold;
-transition:.2s;
+.logo{
+ font:800 27px Poppins,sans-serif;color:var(--purple);
+ letter-spacing:-1px;
 }
-.btn:hover{background:#573397;transform:translateY(-2px)}
-.btn-light{background:white;color:#7045b8}
-
+.navlinks{display:flex;gap:22px;align-items:center;font-size:14px}
+.navlinks a{color:#665875}
+.navlinks a:hover{color:var(--purple)}
+.navbtn{
+ background:var(--purple);color:white!important;
+ padding:9px 17px;border-radius:30px;
+}
 .hero{
-padding:85px 0;
-background:linear-gradient(135deg,#eee5ff,#fff 55%,#f2eaff);
+ max-width:1100px;margin:auto;padding:75px 22px 65px;
+ display:grid;grid-template-columns:1.1fr .9fr;
+ align-items:center;gap:30px;min-height:520px;
 }
-.hero-grid{
-display:grid;
-grid-template-columns:1.1fr .9fr;
-align-items:center;
-gap:45px;
-}
-.tag{
-display:inline-block;
-background:#e9ddff;color:#7045b8;
-padding:7px 15px;border-radius:30px;
-font-size:13px;font-weight:bold;
-margin-bottom:20px;
+.eyebrow{
+ display:inline-block;background:#eee4fb;color:var(--purple);
+ padding:7px 15px;border-radius:30px;font-size:13px;
 }
 h1{
-font-size:clamp(38px,6vw,62px);
-line-height:1.25;
-margin-bottom:20px;
-color:#34264e;
+ font:800 clamp(38px,6vw,65px) Poppins,'Hind Siliguri',sans-serif;
+ line-height:1.15;margin:20px 0 14px;
+ color:var(--deep);
 }
-.highlight{color:#8050c9}
-.hero p{font-size:17px;color:#746a80;margin-bottom:28px}
-.buttons{display:flex;gap:12px;flex-wrap:wrap}
-
-.preview{
-background:white;
-padding:14px;
-border-radius:28px;
-max-width:350px;
-margin:auto;
-box-shadow:0 25px 65px #7045b830;
+h1 span{
+ background:linear-gradient(90deg,#7045b8,#d26fc5);
+ -webkit-background-clip:text;color:transparent;
 }
-.phone{
-background:#f8f5ff;
-border-radius:20px;
-padding:22px;
-min-height:380px;
+.hero p{font-size:18px;color:var(--muted);line-height:1.8;max-width:510px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:9px;
+ padding:13px 22px;border-radius:15px;font-weight:600;
+ transition:.25s;box-shadow:0 7px 20px #7045b825;
 }
-.phone-head{
-display:flex;
-justify-content:space-between;
-color:#7045b8;
-font-weight:bold;
-margin-bottom:25px;
+.btn:hover{transform:translateY(-4px)}
+.primary{background:linear-gradient(135deg,#7045b8,#9a64d7);color:white}
+.secondary{background:white;border:1px solid #e4d6f5;color:var(--purple)}
+.ai-scene{
+ min-height:350px;display:flex;align-items:center;justify-content:center;
+ perspective:900px;position:relative;
 }
-.post{
-background:white;
-padding:15px;
-border-radius:15px;
-margin:13px 0;
+.orbit{
+ width:280px;height:280px;border:1px solid #d9c2f3;
+ border-radius:50%;position:absolute;
+ animation:spin 18s linear infinite;
 }
-.post small{color:#9979c1}
-.post p{font-size:14px;margin:7px 0;color:#514960}
-
-.section{padding:80px 0}
-.section-title{text-align:center;margin-bottom:42px}
-.section-title h2{font-size:33px;color:#392a52}
-.section-title p{color:#897e96;margin-top:8px}
-
-.features{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
+.orbit:before,.orbit:after{
+ content:"";position:absolute;width:18px;height:18px;border-radius:50%;
+ background:#b47be9;box-shadow:0 0 22px #b47be9;
+}
+.orbit:before{top:35px;left:32px}
+.orbit:after{bottom:25px;right:30px}
+.orbit.two{
+ width:340px;height:340px;border-color:#eadcf8;
+ animation:spin 25s linear infinite reverse;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ai-core{
+ width:190px;height:190px;border-radius:48px;
+ background:linear-gradient(145deg,#a477e2,#5b328f);
+ display:flex;align-items:center;justify-content:center;
+ transform:rotateY(-15deg) rotateX(10deg);
+ box-shadow:15px 20px 40px #60348c55,inset 4px 4px 15px #ffffff70;
+ animation:bob 4s ease-in-out infinite;
+ position:relative;z-index:2;
+}
+.ai-core span{font-size:85px;filter:drop-shadow(0 7px 10px #32154a66)}
+@keyframes bob{
+ 0%,100%{transform:translateY(0) rotateY(-15deg) rotateX(10deg)}
+ 50%{transform:translateY(-17px) rotateY(12deg) rotateX(-5deg)}
+}
+.float-card{
+ position:absolute;background:white;padding:11px 15px;
+ border-radius:15px;box-shadow:0 10px 30px #40205c20;
+ font-size:13px;z-index:3;
+ animation:bob 4s ease-in-out infinite;
+}
+.fc1{top:30px;right:5px}
+.fc2{bottom:35px;left:0;animation-delay:1s}
+section{padding:65px 20px}
+.container{max-width:1050px;margin:auto}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:34px;margin:0 0 8px;color:var(--deep)}
+.section-title p{color:var(--muted);margin:0}
+.ai-section{
+ background:linear-gradient(135deg,#29183e,#4a286d);
+ color:white;position:relative;overflow:hidden;
+}
+.ai-section:before{
+ content:"";position:absolute;width:350px;height:350px;
+ border-radius:50%;background:#9b5ad6;filter:blur(110px);
+ opacity:.25;top:-100px;right:-80px;
+}
+.ai-section .section-title h2{color:white}
+.ai-section .section-title p{color:#d8c8e8}
+.ai-grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:15px;
+ position:relative;
+}
+.ai-card{
+ padding:22px;border:1px solid #ffffff24;
+ background:#ffffff0d;border-radius:20px;
+ backdrop-filter:blur(10px);transition:.3s;
+}
+.ai-card:hover{transform:translateY(-5px);background:#ffffff17}
+.ai-card .emoji{font-size:29px}
+.ai-card h3{margin:9px 0 5px;font-size:19px}
+.ai-card p{margin:0;color:#d9cce6;line-height:1.7;font-size:14px}
+.feature-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
 }
 .feature{
-background:white;
-border:1px solid #eee7f7;
-padding:27px;
-border-radius:20px;
-transition:.2s;
+ background:white;border:1px solid #eee5f7;
+ border-radius:20px;padding:23px;text-align:center;
+ box-shadow:0 8px 25px #49306408;
+ transition:.3s;
 }
-.feature:hover{
-transform:translateY(-5px);
-box-shadow:0 12px 35px #7045b815;
+.feature:hover{transform:translateY(-5px);box-shadow:0 14px 30px #49306415}
+.feature .emoji{font-size:35px}
+.feature h3{margin:10px 0 5px}
+.feature p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+.steps{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
 }
-.icon{
-width:52px;height:52px;
-display:grid;place-items:center;
-background:#f0e8ff;
-border-radius:15px;
-font-size:25px;
-margin-bottom:15px;
+.step{
+ background:#f0e8fa;border-radius:18px;padding:22px;
 }
-.feature h3{color:#533a76;margin-bottom:8px}
-.feature p{font-size:14px;color:#81788e}
-
-.about{background:white}
-.about-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:45px;align-items:center;
+.step b{
+ width:35px;height:35px;display:flex;align-items:center;
+ justify-content:center;background:var(--purple);color:white;
+ border-radius:50%;margin-bottom:12px;
 }
-.about-art{
-background:linear-gradient(135deg,#7045b8,#a178da);
-border-radius:25px;
-padding:40px;
-color:white;
-min-height:270px;
-display:flex;
-flex-direction:column;
-justify-content:center;
+.step p{color:#756786;font-size:14px;line-height:1.7}
+.download{
+ background:linear-gradient(135deg,#7045b8,#382052);
+ color:white;text-align:center;border-radius:26px;padding:42px 20px;
 }
-.about-art h2{font-size:45px}
-.about-text h2{font-size:32px;margin-bottom:15px}
-.about-text p{color:#81788e;margin-bottom:15px}
-
-.team{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
-max-width:760px;
-margin:auto;
-}
-.person{
-background:white;
-border:1px solid #eee7f7;
-border-radius:20px;
-padding:30px 15px;
-text-align:center;
+.download h2{font-size:32px;margin:0 0 8px}
+.download p{color:#e5d8f2}
+.download .btn{background:white;color:#7045b8;margin-top:12px}
+.founder{text-align:center}
+.founder-card{
+ display:inline-block;background:white;border:1px solid #eee4f6;
+ border-radius:22px;padding:28px 45px;box-shadow:0 12px 30px #49306410;
 }
 .avatar{
-width:75px;height:75px;
-margin:0 auto 15px;
-display:grid;place-items:center;
-border-radius:50%;
-background:#eee5ff;color:#7045b8;
-font-size:30px;font-weight:bold;
+ width:76px;height:76px;border-radius:50%;
+ margin:auto auto 12px;background:linear-gradient(135deg,#7045b8,#d78bd4);
+ display:grid;place-items:center;font-size:32px;color:white;
 }
-.person h3{font-size:17px;color:#493360}
-.person p{color:#897e96;font-size:14px}
-
-.cta{
-background:linear-gradient(120deg,#7045b8,#976bd2);
-color:white;
-text-align:center;
-padding:60px 20px;
-border-radius:25px;
+.founder-card h3{margin:0}
+.founder-card p{color:var(--muted);margin:4px 0 15px}
+.fb{
+ display:inline-block;background:#1877f2;color:white;
+ padding:10px 20px;border-radius:30px;font-weight:600;
 }
-.cta h2{font-size:32px;margin-bottom:10px}
-.cta p{margin-bottom:22px;opacity:.9}
-
 footer{
-margin-top:80px;
-background:#291d3e;
-color:#d9cce9;
-padding:35px 0;
+ background:#241633;color:#d9cce6;text-align:center;
+ padding:28px 15px;font-size:13px;
 }
-.footer{
-display:flex;justify-content:space-between;
-align-items:center;gap:20px;flex-wrap:wrap;
+footer a{margin:0 8px;color:white}
+footer p{margin:9px 0}
+.popup{
+ position:fixed;inset:0;background:#160d23df;
+ backdrop-filter:blur(12px);z-index:100;
+ display:flex;align-items:center;justify-content:center;
+ padding:16px;opacity:1;transition:.35s;
 }
-footer .logo{color:white}
-footer p{font-size:13px;color:#bcaecc}
-
-@media(max-width:750px){
-.navlinks{gap:10px;font-size:12px}
-.hide-mobile{display:none}
-.hero{padding:55px 0}
-.hero-grid,.about-grid{grid-template-columns:1fr;gap:35px}
-.hero-grid{text-align:center}
-.hero p{font-size:15px}
-.buttons{justify-content:center}
-.features{grid-template-columns:1fr}
-.section{padding:60px 0}
-.team{grid-template-columns:1fr}
-.preview{max-width:310px}
+.popup.hidden{opacity:0;pointer-events:none}
+.popup-box{
+ width:100%;max-width:480px;max-height:90vh;overflow:auto;
+ background:#fff;border-radius:25px;padding:27px 22px;
+ text-align:center;position:relative;
+ box-shadow:0 25px 90px #0007;
+ transform:scale(1);transition:.35s;
+}
+.popup.hidden .popup-box{transform:scale(.9)}
+.popup-logo{
+ font:800 30px Poppins;color:var(--purple);
+}
+.popup-box h2{font-size:27px;margin:9px 0;color:var(--deep)}
+.popup-box>p{color:var(--muted);line-height:1.7;margin:8px 0 18px}
+.popup-ai{
+ background:linear-gradient(135deg,#2a183f,#7544a6);
+ color:white;border-radius:18px;padding:20px;margin:15px 0;
+}
+.popup-ai .big{font-size:42px}
+.popup-ai h3{margin:5px 0}
+.popup-ai p{font-size:13px;color:#e8d9f4;margin:0;line-height:1.6}
+.popup-list{
+ display:grid;grid-template-columns:1fr 1fr;gap:9px;
+ text-align:left;margin:17px 0;
+}
+.popup-list div{
+ background:#f5effb;border-radius:12px;padding:10px;
+ font-size:13px;
+}
+.popup-actions{display:grid;gap:10px}
+.popup-actions .btn{width:100%;border:0}
+.close{
+ position:absolute;right:14px;top:12px;
+ border:0;background:#f2edf7;border-radius:50%;
+ width:34px;height:34px;font-size:20px;color:#59436e;
+}
+@media(max-width:700px){
+ .nav{padding:10px 15px}
+ .navlinks{gap:10px;font-size:12px}
+ .navlinks a:not(.navbtn){display:none}
+ .hero{grid-template-columns:1fr;padding:50px 20px 35px;text-align:center}
+ .hero p{margin:auto}
+ .actions{justify-content:center}
+ .ai-scene{min-height:320px}
+ .feature-grid{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr}
+ .ai-grid{grid-template-columns:1fr}
+ .section-title h2{font-size:28px}
+ .orbit{width:240px;height:240px}
+ .orbit.two{width:290px;height:290px}
+ .ai-core{width:155px;height:155px}
+ .ai-core span{font-size:70px}
+}
+@media(max-width:390px){
+ .feature-grid{grid-template-columns:1fr}
+ .popup-box{padding:23px 16px}
 }
 </style>
 </head>
 
 <body>
+<div id="particles"></div>
 
 <header>
-<div class="container">
-<nav>
-<a class="logo" href="#home">HeyU <span>Bangladesh</span></a>
-<div class="navlinks">
-<a href="#home">Home</a>
-<a class="hide-mobile" href="#features">Features</a>
-<a class="hide-mobile" href="#about">About</a>
-<a class="hide-mobile" href="#team">Team</a>
-<a class="btn" href="https://heyu-confession.pages.dev/">Open App</a>
-</div>
-</nav>
-</div>
+ <nav class="nav">
+  <a class="logo" href="#">HeyU</a>
+  <div class="navlinks">
+   <a href="#ai">HeyU AI</a>
+   <a href="#features">Features</a>
+   <a href="#about">About</a>
+   <a class="navbtn" href="https://heyu-confession.pages.dev/">Enter HeyU ↗</a>
+  </div>
+ </nav>
 </header>
 
 <main>
-
-<section class="hero" id="home">
-<div class="container hero-grid">
-<div>
-<span class="tag">WELCOME TO HEYU BANGLADESH</span>
-<h1>মনের কথা,<br><span class="highlight">নিজের মতো।</span></h1>
-<p>
-তোমার অনুভূতি প্রকাশ করো, নিজের গল্প শেয়ার করো
-এবং নতুন মানুষের সাথে যুক্ত হও।
-HeyU Bangladesh তোমার জন্য তৈরি একটি বাংলা কমিউনিটি প্ল্যাটফর্ম।
-</p>
-<div class="buttons">
-<a class="btn" href="https://heyu-confession.pages.dev/">Explore HeyU →</a>
-<a class="btn btn-light" href="#about">Discover More</a>
-</div>
-</div>
-
-<div class="preview">
-<div class="phone">
-<div class="phone-head">
-<span>HeyU.</span>
-<span>♡</span>
-</div>
-<h3 style="color:#49316d">আজকের অনুভূতি</h3>
-<p style="font-size:12px;color:#9286a2">মনের কথা, নিজের মতো করে।</p>
-<div class="post">
-<small>Anonymous · Confession</small>
-<p>কিছু কথা কখনো বলা হয় না, শুধু মনে জমে থাকে...</p>
-<span>💜 ♡</span>
-</div>
-<div class="post">
-<small>Community · Story</small>
-<p>নতুন মানুষের সাথে পরিচয় হোক সুন্দর কিছু গল্পের মাধ্যমে।</p>
-<span>💜 ♡</span>
-</div>
-<div class="post">
-<small>HeyU Bangladesh</small>
-<p>তোমার অনুভূতিরও একটা জায়গা আছে।</p>
-<span>💜 ♡</span>
-</div>
-</div>
-</div>
-</div>
+<section class="hero">
+ <div>
+  <span class="eyebrow">✦ WELCOME TO HEYU BANGLADESH</span>
+  <h1>মনের কথা,<br><span>নিজের মতো।</span></h1>
+  <p>কথা বলো, অনুভূতি প্রকাশ করো, নতুন আইডিয়া খুঁজে নাও। তোমার জন্য এক জায়গায় HeyU AI, Community Chat এবং Confession।</p>
+  <div class="actions">
+   <a class="btn primary" href="https://heyu-confession.pages.dev/">✦ Enter HeyU</a>
+   <a class="btn secondary" href="https://github.com/Bulbulhosseb/appnova/releases/download/v1.0.0/HeyU.apk">↓ Download APK</a>
+  </div>
+ </div>
+ <div class="ai-scene">
+  <div class="orbit"></div>
+  <div class="orbit two"></div>
+  <div class="ai-core"><span>💜</span></div>
+  <div class="float-card fc1">✨ HeyU AI</div>
+  <div class="float-card fc2">💬 Let's Talk</div>
+ </div>
 </section>
 
-<section class="section" id="features">
-<div class="container">
-<div class="section-title">
-<h2>Discover HeyU</h2>
-<p>একটি জায়গা, অনেক অনুভূতি।</p>
-</div>
-<div class="features">
-<div class="feature">
-<div class="icon">💜</div>
-<h3>Confession</h3>
-<p>নিজের মনের কথা, ভালোবাসা ও না বলা অনুভূতি প্রকাশ করো।</p>
-</div>
-<div class="feature">
-<div class="icon">💬</div>
-<h3>Community Chat</h3>
-<p>কমিউনিটির মানুষের সাথে কথা বলো ও নতুন সংযোগ তৈরি করো।</p>
-</div>
-<div class="feature">
-<div class="icon">📨</div>
-<h3>Inbox</h3>
-<p>কমিউনিটির কথোপকথনে অংশগ্রহণ করো।</p>
-</div>
-<div class="feature">
-<div class="icon">❤️</div>
-<h3>Reactions</h3>
-<p>পোস্টে নিজের প্রতিক্রিয়া জানাও।</p>
-</div>
-<div class="feature">
-<div class="icon">👤</div>
-<h3>Personal Profile</h3>
-<p>নিজের পরিচিতি ও পোস্টগুলো সাজিয়ে রাখো।</p>
-</div>
-<div class="feature">
-<div class="icon">🌸</div>
-<h3>Your Stories</h3>
-<p>তোমার গল্প ও অনুভূতি শেয়ার করো।</p>
-</div>
-</div>
-</div>
+<section class="ai-section" id="ai">
+ <div class="container">
+  <div class="section-title">
+   <h2>Meet HeyU AI 💜</h2>
+   <p>শুধু উত্তর নয়, কথোপকথনে আন্তরিকতার ছোঁয়া।</p>
+  </div>
+  <div class="ai-grid">
+   <article class="ai-card">
+    <div class="emoji">💗</div>
+    <h3>অনুভূতি বুঝতে পারে</h3>
+    <p>তোমার কথার ধরন ও অনুভূতি বুঝে আন্তরিকভাবে কথা বলতে পারে।</p>
+   </article>
+   <article class="ai-card">
+    <div class="emoji">🥺</div>
+    <h3>রাগ ও অভিমান</h3>
+    <p>রাগ বা অভিমানের মুহূর্তে সুন্দরভাবে কথা বলে মন ভালো করতে সাহায্য করে।</p>
+   </article>
+   <article class="ai-card">
+    <div class="emoji">🌟</div>
+    <h3>Motivation</h3>
+    <p>মনোবল বাড়াতে, হতাশা কাটাতে এবং সামনে এগিয়ে যেতে উৎসাহ দেয়।</p>
+   </article>
+   <article class="ai-card">
+    <div class="emoji">💡</div>
+    <h3>Ideas & Suggestions</h3>
+    <p>নতুন আইডিয়া, পরিকল্পনা এবং সমস্যা সমাধানে সাহায্য করে।</p>
+   </article>
+   <article class="ai-card">
+    <div class="emoji">🎵</div>
+    <h3>Music Time</h3>
+    <p>মন খারাপের সময়ে গান শোনার অভিজ্ঞতা উপভোগ করতে পারবে।</p>
+   </article>
+   <article class="ai-card">
+    <div class="emoji">🫶</div>
+    <h3>স্বাভাবিক কথোপকথন</h3>
+    <p>বন্ধুসুলভ, সুন্দর ও স্বাভাবিকভাবে কথা বলার অভিজ্ঞতা।</p>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section class="section about" id="about">
-<div class="container about-grid">
-<div class="about-art">
-<h2>HeyU.</h2>
-<h3>HeyU Bangladesh</h3>
-<p>Every feeling deserves a voice.</p>
-</div>
-<div class="about-text">
-<h2>About HeyU Bangladesh</h2>
-<p>
-HeyU Bangladesh একটি বাংলা Confession ও Community Platform।
-এখানে মানুষ নিজেদের অনুভূতি, গল্প ও মনের কথা প্রকাশ করতে পারে।
-</p>
-<p>
-আমাদের লক্ষ্য হলো একটি সুন্দর, সম্মানজনক ও বন্ধুত্বপূর্ণ
-অনলাইন কমিউনিটি তৈরি করা।
-</p>
-<p><strong>HeyU — মনের কথা, নিজের মতো।</strong></p>
-<a class="btn" href="https://heyu-confession.pages.dev/">Visit Main App</a>
-</div>
-</div>
+<section id="features">
+ <div class="container">
+  <div class="section-title">
+   <h2>Explore HeyU</h2>
+   <p>এক জায়গায় তোমার প্রয়োজনীয় অভিজ্ঞতা।</p>
+  </div>
+  <div class="feature-grid">
+   <article class="feature">
+    <div class="emoji">🤖</div>
+    <h3>HeyU AI</h3>
+    <p>AI-এর সঙ্গে কথা বলো, আইডিয়া নাও এবং সময় কাটাও।</p>
+   </article>
+   <article class="feature">
+    <div class="emoji">💬</div>
+    <h3>Community Chat</h3>
+    <p>কমিউনিটির সঙ্গে কথা বলো ও মতামত শেয়ার করো।</p>
+   </article>
+   <article class="feature">
+    <div class="emoji">💌</div>
+    <h3>Confession</h3>
+    <p>মনের কথা ও অনুভূতি প্রকাশ করো নিজের মতো করে।</p>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section class="section" id="team">
-<div class="container">
-<div class="section-title">
-<h2>Our Leadership</h2>
-<p>Meet the people behind HeyU Bangladesh.</p>
-</div>
-<div class="team">
-<div class="person">
-<div class="avatar">B</div>
-<h3>Mohammad Bulbul Ahmed</h3>
-<p>Founder & CEO</p>
-</div>
-<div class="person">
-<div class="avatar">S</div>
-<h3>Sujoy Hasan Joy</h3>
-<p>CEO</p>
-</div>
-</div>
-</div>
+<section id="about">
+ <div class="container">
+  <div class="section-title">
+   <h2>কীভাবে ব্যবহার করবে?</h2>
+   <p>শুরু করা খুবই সহজ।</p>
+  </div>
+  <div class="steps">
+   <div class="step">
+    <b>1</b>
+    <h3>Enter HeyU</h3>
+    <p>ওয়েবসাইট থেকে মূল HeyU অ্যাপে প্রবেশ করো।</p>
+   </div>
+   <div class="step">
+    <b>2</b>
+    <h3>Create Account / Login</h3>
+    <p>নিজের অ্যাকাউন্ট তৈরি করো অথবা Login করো।</p>
+   </div>
+   <div class="step">
+    <b>3</b>
+    <h3>Explore & Enjoy</h3>
+    <p>AI, Community Chat ও Confession ব্যবহার শুরু করো।</p>
+   </div>
+  </div>
+ </div>
 </section>
 
-<section class="container">
-<div class="cta">
-<h2>তোমার গল্প শুরু হোক HeyU-তে</h2>
-<p>মনের কথা প্রকাশ করো। নিজের মতো করে যুক্ত হও।</p>
-<a class="btn btn-light" href="https://heyu-confession.pages.dev/">Explore HeyU Now →</a>
-</div>
+<section>
+ <div class="container">
+  <div class="download">
+   <h2>Ready to Explore HeyU?</h2>
+   <p>তোমার Android ফোনে HeyU ডাউনলোড করো।</p>
+   <a class="btn" href="https://github.com/Bulbulhosseb/appnova/releases/download/v1.0.0/HeyU.apk">↓ Download HeyU APK</a>
+   <p style="font-size:12px;margin-top:12px">Android • Version 1.0.0</p>
+  </div>
+ </div>
 </section>
 
+<section class="founder">
+ <div class="container">
+  <div class="section-title">
+   <h2>Meet the Founder</h2>
+   <p>Behind the idea of HeyU Bangladesh.</p>
+  </div>
+  <div class="founder-card">
+   <div class="avatar">H</div>
+   <h3>Mohammad Bulbul Ahmed</h3>
+   <p>Founder & CEO, HeyU</p>
+   <a class="fb" href="https://www.facebook.com/Mohammadsheikh0" target="_blank" rel="noopener">f &nbsp; Facebook Profile</a>
+  </div>
+ </div>
+</section>
 </main>
 
 <footer>
-<div class="container footer">
-<div>
-<div class="logo">HeyU Bangladesh</div>
-<p>মনের কথা, নিজের মতো।</p>
-</div>
-<div>
-<a href="https://heyu-confession.pages.dev/">Open HeyU</a>
-<p>© <span id="year"></span> HeyU Bangladesh. All rights reserved.</p>
-</div>
-</div>
+ <div class="logo" style="color:#d5b5ff">HeyU</div>
+ <p>মনের কথা, নিজের মতো।</p>
+ <p>
+  <a href="#about">About</a>
+  <a href="https://heyu-confession.pages.dev/">Enter HeyU</a>
+  <a href="https://www.facebook.com/Mohammadsheikh0" target="_blank" rel="noopener">Contact / Facebook</a>
+ </p>
+ <p>© 2026 HeyU Bangladesh. All rights reserved.</p>
 </footer>
 
-<script>
-document.getElementById("year").textContent =
-new Date().getFullYear();
-</script>
+<!-- WELCOME POPUP -->
+<div class="popup" id="welcomePopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+ <div class="popup-box">
+  <button class="close" id="closePopup" aria-label="Close">×</button>
+  <div class="popup-logo">HeyU</div>
+  <h2 id="popupTitle">Welcome to HeyU 💜</h2>
+  <p>এখানে তুমি কী কী করতে পারবে, একবার দেখে নাও।</p>
+  <div class="popup-ai">
+   <div class="big">💜</div>
+   <h3>Meet HeyU AI</h3>
+   <p>রাগ-অভিমান বুঝতে পারে, সুন্দরভাবে কথা বলে, মোটিভেট করে, আইডিয়া দেয় এবং গান শোনার অভিজ্ঞতা দেয়।</p>
+  </div>
+  <div class="popup-list">
+   <div>🤖 HeyU AI</div>
+   <div>💬 Community Chat</div>
+   <div>💌 Confession</div>
+   <div>❤️ Comments & Reactions</div>
+  </div>
+  <p style="font-size:13px">ব্যবহার শুরু করতে অ্যাকাউন্ট তৈরি অথবা Login করতে হবে।</p>
+  <div class="popup-actions">
+   <a class="btn primary" href="https://heyu-confession.pages.dev/">Enter HeyU →</a>
+   <a class="btn secondary" href="https://github.com/Bulbulhosseb/appnova/releases/download/v1.0.0/HeyU.apk">↓ Download Android APK</a>
+  </div>
+ </div>
+</div>
 
+<script>
+// Floating particles
+const particleBox=document.getElementById('particles');
+for(let i=0;i<18;i++){
+ const p=document.createElement('span');
+ p.className='particle';
+ p.style.left=Math.random()*100+'%';
+ p.style.top=Math.random()*100+'%';
+ p.style.animationDelay=(Math.random()*10)+'s';
+ p.style.animationDuration=(9+Math.random()*10)+'s';
+ particleBox.appendChild(p);
+}
+
+// Welcome popup
+const popup=document.getElementById('welcomePopup');
+function closeWelcome(){
+ popup.classList.add('hidden');
+}
+document.getElementById('closePopup').addEventListener('click',closeWelcome);
+popup.addEventListener('click',e=>{
+ if(e.target===popup) closeWelcome();
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape') closeWelcome();
+});
+</script>
 </body>
 </html>
