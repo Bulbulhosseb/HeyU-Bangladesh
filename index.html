@@ -33,6 +33,7 @@ body{
 }
 a{text-decoration:none;color:inherit}
 button{font-family:inherit;cursor:pointer}
+
 #particles{
  position:fixed;inset:0;pointer-events:none;z-index:-1;
  overflow:hidden;
@@ -46,6 +47,7 @@ button{font-family:inherit;cursor:pointer}
  0%,100%{transform:translateY(0) translateX(0)}
  50%{transform:translateY(-90px) translateX(35px)}
 }
+
 header{
  position:sticky;top:0;z-index:20;
  background:rgba(255,255,255,.85);
@@ -67,6 +69,7 @@ header{
  background:var(--purple);color:white!important;
  padding:9px 17px;border-radius:30px;
 }
+
 .hero{
  max-width:1100px;margin:auto;padding:75px 22px 65px;
  display:grid;grid-template-columns:1.1fr .9fr;
@@ -85,7 +88,10 @@ h1 span{
  background:linear-gradient(90deg,#7045b8,#d26fc5);
  -webkit-background-clip:text;color:transparent;
 }
-.hero p{font-size:18px;color:var(--muted);line-height:1.8;max-width:510px}
+.hero p{
+ font-size:18px;color:var(--muted);
+ line-height:1.8;max-width:510px;
+}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
 .btn{
  display:inline-flex;align-items:center;justify-content:center;gap:9px;
@@ -95,6 +101,7 @@ h1 span{
 .btn:hover{transform:translateY(-4px)}
 .primary{background:linear-gradient(135deg,#7045b8,#9a64d7);color:white}
 .secondary{background:white;border:1px solid #e4d6f5;color:var(--purple)}
+
 .ai-scene{
  min-height:350px;display:flex;align-items:center;justify-content:center;
  perspective:900px;position:relative;
@@ -115,6 +122,7 @@ h1 span{
  animation:spin 25s linear infinite reverse;
 }
 @keyframes spin{to{transform:rotate(360deg)}}
+
 .ai-core{
  width:190px;height:190px;border-radius:48px;
  background:linear-gradient(145deg,#a477e2,#5b328f);
@@ -137,11 +145,13 @@ h1 span{
 }
 .fc1{top:30px;right:5px}
 .fc2{bottom:35px;left:0;animation-delay:1s}
+
 section{padding:65px 20px}
 .container{max-width:1050px;margin:auto}
 .section-title{text-align:center;margin-bottom:35px}
 .section-title h2{font-size:34px;margin:0 0 8px;color:var(--deep)}
 .section-title p{color:var(--muted);margin:0}
+
 .ai-section{
  background:linear-gradient(135deg,#29183e,#4a286d);
  color:white;position:relative;overflow:hidden;
@@ -166,6 +176,7 @@ section{padding:65px 20px}
 .ai-card .emoji{font-size:29px}
 .ai-card h3{margin:9px 0 5px;font-size:19px}
 .ai-card p{margin:0;color:#d9cce6;line-height:1.7;font-size:14px}
+
 .feature-grid{
  display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
 }
@@ -179,6 +190,7 @@ section{padding:65px 20px}
 .feature .emoji{font-size:35px}
 .feature h3{margin:10px 0 5px}
 .feature p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+
 .steps{
  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
 }
@@ -191,6 +203,7 @@ section{padding:65px 20px}
  border-radius:50%;margin-bottom:12px;
 }
 .step p{color:#756786;font-size:14px;line-height:1.7}
+
 .download{
  background:linear-gradient(135deg,#7045b8,#382052);
  color:white;text-align:center;border-radius:26px;padding:42px 20px;
@@ -198,10 +211,12 @@ section{padding:65px 20px}
 .download h2{font-size:32px;margin:0 0 8px}
 .download p{color:#e5d8f2}
 .download .btn{background:white;color:#7045b8;margin-top:12px}
+
 .founder{text-align:center}
 .founder-card{
  display:inline-block;background:white;border:1px solid #eee4f6;
- border-radius:22px;padding:28px 45px;box-shadow:0 12px 30px #49306410;
+ border-radius:22px;padding:28px 45px;
+ box-shadow:0 12px 30px #49306410;
 }
 .avatar{
  width:76px;height:76px;border-radius:50%;
@@ -214,59 +229,22 @@ section{padding:65px 20px}
  display:inline-block;background:#1877f2;color:white;
  padding:10px 20px;border-radius:30px;font-weight:600;
 }
+
 footer{
  background:#241633;color:#d9cce6;text-align:center;
  padding:28px 15px;font-size:13px;
 }
 footer a{margin:0 8px;color:white}
 footer p{margin:9px 0}
-.popup{
- position:fixed;inset:0;background:#160d23df;
- backdrop-filter:blur(12px);z-index:100;
- display:flex;align-items:center;justify-content:center;
- padding:16px;opacity:1;transition:.35s;
-}
-.popup.hidden{opacity:0;pointer-events:none}
-.popup-box{
- width:100%;max-width:480px;max-height:90vh;overflow:auto;
- background:#fff;border-radius:25px;padding:27px 22px;
- text-align:center;position:relative;
- box-shadow:0 25px 90px #0007;
- transform:scale(1);transition:.35s;
-}
-.popup.hidden .popup-box{transform:scale(.9)}
-.popup-logo{
- font:800 30px Poppins;color:var(--purple);
-}
-.popup-box h2{font-size:27px;margin:9px 0;color:var(--deep)}
-.popup-box>p{color:var(--muted);line-height:1.7;margin:8px 0 18px}
-.popup-ai{
- background:linear-gradient(135deg,#2a183f,#7544a6);
- color:white;border-radius:18px;padding:20px;margin:15px 0;
-}
-.popup-ai .big{font-size:42px}
-.popup-ai h3{margin:5px 0}
-.popup-ai p{font-size:13px;color:#e8d9f4;margin:0;line-height:1.6}
-.popup-list{
- display:grid;grid-template-columns:1fr 1fr;gap:9px;
- text-align:left;margin:17px 0;
-}
-.popup-list div{
- background:#f5effb;border-radius:12px;padding:10px;
- font-size:13px;
-}
-.popup-actions{display:grid;gap:10px}
-.popup-actions .btn{width:100%;border:0}
-.close{
- position:absolute;right:14px;top:12px;
- border:0;background:#f2edf7;border-radius:50%;
- width:34px;height:34px;font-size:20px;color:#59436e;
-}
+
 @media(max-width:700px){
  .nav{padding:10px 15px}
  .navlinks{gap:10px;font-size:12px}
  .navlinks a:not(.navbtn){display:none}
- .hero{grid-template-columns:1fr;padding:50px 20px 35px;text-align:center}
+ .hero{
+  grid-template-columns:1fr;
+  padding:50px 20px 35px;text-align:center;
+ }
  .hero p{margin:auto}
  .actions{justify-content:center}
  .ai-scene{min-height:320px}
@@ -281,7 +259,7 @@ footer p{margin:9px 0}
 }
 @media(max-width:390px){
  .feature-grid{grid-template-columns:1fr}
- .popup-box{padding:23px 16px}
+ .founder-card{padding:25px 18px}
 }
 </style>
 </head>
@@ -302,6 +280,7 @@ footer p{margin:9px 0}
 </header>
 
 <main>
+
 <section class="hero">
  <div>
   <span class="eyebrow">✦ WELCOME TO HEYU BANGLADESH</span>
@@ -312,6 +291,7 @@ footer p{margin:9px 0}
    <a class="btn secondary" href="https://github.com/Bulbulhosseb/appnova/releases/download/v1.0.0/HeyU.apk">↓ Download APK</a>
   </div>
  </div>
+
  <div class="ai-scene">
   <div class="orbit"></div>
   <div class="orbit two"></div>
@@ -327,32 +307,38 @@ footer p{margin:9px 0}
    <h2>Meet HeyU AI 💜</h2>
    <p>শুধু উত্তর নয়, কথোপকথনে আন্তরিকতার ছোঁয়া।</p>
   </div>
+
   <div class="ai-grid">
    <article class="ai-card">
     <div class="emoji">💗</div>
     <h3>অনুভূতি বুঝতে পারে</h3>
     <p>তোমার কথার ধরন ও অনুভূতি বুঝে আন্তরিকভাবে কথা বলতে পারে।</p>
    </article>
+
    <article class="ai-card">
     <div class="emoji">🥺</div>
     <h3>রাগ ও অভিমান</h3>
     <p>রাগ বা অভিমানের মুহূর্তে সুন্দরভাবে কথা বলে মন ভালো করতে সাহায্য করে।</p>
    </article>
+
    <article class="ai-card">
     <div class="emoji">🌟</div>
     <h3>Motivation</h3>
     <p>মনোবল বাড়াতে, হতাশা কাটাতে এবং সামনে এগিয়ে যেতে উৎসাহ দেয়।</p>
    </article>
+
    <article class="ai-card">
     <div class="emoji">💡</div>
     <h3>Ideas & Suggestions</h3>
     <p>নতুন আইডিয়া, পরিকল্পনা এবং সমস্যা সমাধানে সাহায্য করে।</p>
    </article>
+
    <article class="ai-card">
     <div class="emoji">🎵</div>
     <h3>Music Time</h3>
     <p>মন খারাপের সময়ে গান শোনার অভিজ্ঞতা উপভোগ করতে পারবে।</p>
    </article>
+
    <article class="ai-card">
     <div class="emoji">🫶</div>
     <h3>স্বাভাবিক কথোপকথন</h3>
@@ -368,17 +354,20 @@ footer p{margin:9px 0}
    <h2>Explore HeyU</h2>
    <p>এক জায়গায় তোমার প্রয়োজনীয় অভিজ্ঞতা।</p>
   </div>
+
   <div class="feature-grid">
    <article class="feature">
     <div class="emoji">🤖</div>
     <h3>HeyU AI</h3>
     <p>AI-এর সঙ্গে কথা বলো, আইডিয়া নাও এবং সময় কাটাও।</p>
    </article>
+
    <article class="feature">
     <div class="emoji">💬</div>
     <h3>Community Chat</h3>
     <p>কমিউনিটির সঙ্গে কথা বলো ও মতামত শেয়ার করো।</p>
    </article>
+
    <article class="feature">
     <div class="emoji">💌</div>
     <h3>Confession</h3>
@@ -394,17 +383,20 @@ footer p{margin:9px 0}
    <h2>কীভাবে ব্যবহার করবে?</h2>
    <p>শুরু করা খুবই সহজ।</p>
   </div>
+
   <div class="steps">
    <div class="step">
     <b>1</b>
     <h3>Enter HeyU</h3>
     <p>ওয়েবসাইট থেকে মূল HeyU অ্যাপে প্রবেশ করো।</p>
    </div>
+
    <div class="step">
     <b>2</b>
     <h3>Create Account / Login</h3>
     <p>নিজের অ্যাকাউন্ট তৈরি করো অথবা Login করো।</p>
    </div>
+
    <div class="step">
     <b>3</b>
     <h3>Explore & Enjoy</h3>
@@ -431,6 +423,7 @@ footer p{margin:9px 0}
    <h2>Meet the Founder</h2>
    <p>Behind the idea of HeyU Bangladesh.</p>
   </div>
+
   <div class="founder-card">
    <div class="avatar">H</div>
    <h3>Mohammad Bulbul Ahmed</h3>
@@ -439,6 +432,7 @@ footer p{margin:9px 0}
   </div>
  </div>
 </section>
+
 </main>
 
 <footer>
@@ -452,35 +446,10 @@ footer p{margin:9px 0}
  <p>© 2026 HeyU Bangladesh. All rights reserved.</p>
 </footer>
 
-<!-- WELCOME POPUP -->
-<div class="popup" id="welcomePopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
- <div class="popup-box">
-  <button class="close" id="closePopup" aria-label="Close">×</button>
-  <div class="popup-logo">HeyU</div>
-  <h2 id="popupTitle">Welcome to HeyU 💜</h2>
-  <p>এখানে তুমি কী কী করতে পারবে, একবার দেখে নাও।</p>
-  <div class="popup-ai">
-   <div class="big">💜</div>
-   <h3>Meet HeyU AI</h3>
-   <p>রাগ-অভিমান বুঝতে পারে, সুন্দরভাবে কথা বলে, মোটিভেট করে, আইডিয়া দেয় এবং গান শোনার অভিজ্ঞতা দেয়।</p>
-  </div>
-  <div class="popup-list">
-   <div>🤖 HeyU AI</div>
-   <div>💬 Community Chat</div>
-   <div>💌 Confession</div>
-   <div>❤️ Comments & Reactions</div>
-  </div>
-  <p style="font-size:13px">ব্যবহার শুরু করতে অ্যাকাউন্ট তৈরি অথবা Login করতে হবে।</p>
-  <div class="popup-actions">
-   <a class="btn primary" href="https://heyu-confession.pages.dev/">Enter HeyU →</a>
-   <a class="btn secondary" href="https://github.com/Bulbulhosseb/appnova/releases/download/v1.0.0/HeyU.apk">↓ Download Android APK</a>
-  </div>
- </div>
-</div>
-
 <script>
 // Floating particles
 const particleBox=document.getElementById('particles');
+
 for(let i=0;i<18;i++){
  const p=document.createElement('span');
  p.className='particle';
@@ -490,19 +459,7 @@ for(let i=0;i<18;i++){
  p.style.animationDuration=(9+Math.random()*10)+'s';
  particleBox.appendChild(p);
 }
-
-// Welcome popup
-const popup=document.getElementById('welcomePopup');
-function closeWelcome(){
- popup.classList.add('hidden');
-}
-document.getElementById('closePopup').addEventListener('click',closeWelcome);
-popup.addEventListener('click',e=>{
- if(e.target===popup) closeWelcome();
-});
-document.addEventListener('keydown',e=>{
- if(e.key==='Escape') closeWelcome();
-});
 </script>
+
 </body>
 </html>
